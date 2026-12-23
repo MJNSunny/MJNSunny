@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cage.svg" width="100%" alt="MJNSunny terminal with Sunny in a veterinary inpatient cage (caregiver and developer, not a veterinarian)" />
+  <img src="./sunny-ward(3).svg" width="100%" alt="MJNSunny terminal with Sunny in a veterinary inpatient cage (caregiver and developer, not a veterinarian)" />
 </p>
 
 <p align="center"><a href="#english">English</a> | <a href="#korean">한국어</a></p>
