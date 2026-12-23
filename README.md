@@ -48,4 +48,4 @@
 - **기술:** Python · PyTorch · XGBoost · FastAPI · SQL · Docker
 - **배경:** 사법통역사(영어·몽골어) · 정책·공익 활동(반려동물 동반 긴급 대피 매뉴얼 등)
 - **다음 목표:** 수의 영양학 · 반려동물 MCT 예후 데이터 분석 · SQLD · 빅데이터분석기사
-- **포트폴리오:** [your-portfolio-url.vercel.app](https://your-portfolio-url.vercel.app)
+- **포트폴리오:** [https://portfolio-vercel-fin.vercel.app/](https://portfolio-vercel-fin.vercel.app/)
