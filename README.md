@@ -14,7 +14,7 @@
 | Project | Result / Scope |
 | --- | --- |
 | **[Cancer type classification from genomic variants](https://github.com/MJNSunny/cancer_sub-classification)** | 🥉 3rd place · 26 cancer types · variant/pathway features, ensemble and post-processing rule validation |
-| **SOMS triage severity support** | GroupKFold leakage checks and rule integration · under-triage rate **6.13% → 2.04%** |
+| **[SOMS triage severity support](https://github.com/MJNSunny/soms-triage-support)** | GroupKFold leakage checks and rule integration · under-triage rate **6.13% → 2.04%** |
 | **Daol (medication and lifestyle guide)** | FastAPI backend connecting prescription storage to schedule and record generation |
 | **Chest X-ray pneumonia prediction web service** | Inference code integration and service endpoints |
 
@@ -39,7 +39,7 @@
 | 프로젝트 | 결과 / 범위 |
 | --- | --- |
 | **[유전체 변이 기반 암종 분류](https://github.com/MJNSunny/cancer_sub-classification)** | 🥉 3위 · 26개 암종 · 변이/경로 피처, 앙상블 및 후처리 규칙 검증 |
-| **SOMS 중증도 분류 보조** | GroupKFold 누수 점검 및 규칙 결합 · 과소분류율 **6.13% → 2.04%** |
+| **[SOMS 중증도 분류 보조](https://github.com/MJNSunny/soms-triage-support)** | GroupKFold 누수 점검 및 규칙 결합 · 과소분류율 **6.13% → 2.04%** |
 | **다올 (복약·생활 습관 가이드)** | 처방 저장부터 스케줄·기록 생성까지 잇는 FastAPI 백엔드 |
 | **흉부 X-Ray 폐렴 예측 웹 서비스** | 추론 코드 연동 및 서비스 엔드포인트 구성 |
 
