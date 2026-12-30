@@ -23,7 +23,7 @@
 - **Stack:** `Python` `PyTorch` `XGBoost` `FastAPI` `SQL` `Docker`
 - **Background:** Court interpreter (English, Mongolian) · Policy and public-interest work, including an emergency evacuation manual for people with companion animals
 - **Next:** Veterinary nutrition · Companion animal MCT prognosis data analysis · SQLD · Big Data Analysis Engineer certification
-- **Portfolio:** [portfolio-vercel-fin.vercel.app](portfolio-vercel-fin.vercel.app)
+- **Portfolio:** [portfolio-vercel-fin.vercel.app](https://portfolio-vercel-fin.vercel.app/)
 
 ---
 
